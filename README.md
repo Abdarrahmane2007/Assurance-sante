@@ -1,6 +1,4 @@
-## Structure du dépôt
-
-├── Analyse-Assurance-Sante.ipynb   # Notebook Jupyter : code et analyse des frais d'assurance santé
+├── Analyse-Assurance-Sante.ipynb   # Notebook Jupyter : code et analyse assurance santé
 ├── datasets/
 │   └── insurance.csv               # Jeu de données utilisé
 ├── figures/                        # Dossier destiné aux graphiques (.png) exportés
